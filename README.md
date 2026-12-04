@@ -2,7 +2,7 @@
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new/template/ubuntu-terminal?referralCode=sLjDXb&utm_medium=integration&utm_source=button&utm_campaign=ubuntu-terminal)
 
-This template gives you an always-on Ubuntu 24.04 shell. Open your Railway domain for a terminal in the browser, or reach it from your own terminal with `railway ssh`. Both can share the same `tmux` session, so a job you start from your laptop is still running when you reconnect from your phone. Your home directory lives on a volume, so repos, GitHub auth and dotfiles survive every redeploy.
+This template gives you an [always-on Ubuntu 24.04 shell](https://github.com/two-workspaces/terminal). Open your Railway domain for a terminal in the browser, or reach it from your own terminal with `railway ssh`. Both can share the same `tmux` session, so a job you start from your laptop is still running when you reconnect from your phone. Your home directory lives on a volume, so repos, GitHub auth and dotfiles survive every redeploy.
 
 ## About Hosting an Ubuntu Terminal
 
