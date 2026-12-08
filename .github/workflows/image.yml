@@ -5,7 +5,7 @@ name: Image
 on:
   push:
     branches: [main]
-    paths-ignore: ["README.md", "template-*.json", "zeabur-template.yaml", "images/**"]
+    paths-ignore: ["README.md", "template-*.json", "zeabur-template.yaml", "docker-compose.yml", "images/**"]
   workflow_dispatch:
 permissions:
   contents: read

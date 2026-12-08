@@ -1,6 +1,6 @@
 # Deploy and Host a Linux Terminal (Ubuntu Web Shell + SSH + tmux) on Railway
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new/template/ubuntu-terminal?referralCode=sLjDXb&utm_medium=integration&utm_source=button&utm_campaign=ubuntu-terminal)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new/template/ubuntu-terminal?referralCode=sLjDXb&utm_medium=integration&utm_source=button&utm_campaign=ubuntu-terminal) <!-- off-railway -->[![Deploy on Hostinger](https://assets.hostinger.com/vps/deploy.svg)](https://www.hostinger.com/docker-hosting?compose_url=https://raw.githubusercontent.com/two-workspaces/terminal/refs/heads/main/docker-compose.yml&REFERRALCODE=GZOBDYMETYN9)<!-- /off-railway -->
 
 This template gives you an always-on Ubuntu 24.04 shell. Open your Railway domain for a terminal in the browser, or SSH in through Railway's TCP proxy. Both land in the same `tmux` session, so a job you start from your laptop is still running when you reconnect from your phone. Your home directory lives on a volume, so repos, GitHub auth and dotfiles survive every redeploy.
 
@@ -50,3 +50,18 @@ Notes and limits:
 Railway is a singular platform to deploy your infrastructure stack. Railway will host your infrastructure so you don't have to deal with configuration, while allowing you to vertically and horizontally scale it.
 
 By deploying an Ubuntu terminal on Railway, you are one step closer to supporting a complete full-stack application with minimal burden. Host your servers, databases, AI agents, and more on Railway.
+
+<!-- off-railway -->
+## Run it on your own server
+
+The same image runs anywhere Docker does. [`docker-compose.yml`](docker-compose.yml) starts it with one volume for `/root`:
+
+```sh
+curl -fsSLO https://raw.githubusercontent.com/two-workspaces/terminal/main/docker-compose.yml
+WEB_PASSWORD='a strong password' docker compose up -d
+```
+
+Open `http://<server-ip>:7681` and log in as `admin`. Leave `WEB_PASSWORD` unset and the container makes a one-off password at every start and prints it in its logs. The login travels over plain HTTP on that port, so put a reverse proxy with HTTPS in front for anything you care about.
+
+On a Hostinger VPS, the Deploy on Hostinger button at the top opens Docker Manager with this file loaded. The button is a referral link.
+<!-- /off-railway -->
